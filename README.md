@@ -19,7 +19,9 @@ started as plain JS, then i moved it to Vue 3 + TypeScript and added tests.<br>
 (please don't use it to decide whether you can drive)
 
 **[hyperpop-2021](https://github.com/darkwhitezero/hyperpop-2021)** ([open it](https://darkwhitezero.github.io/hyperpop-2021/))<br>
-one page about what russian hyperpop went through in 2021. six releases, glitchy visuals, and a github action that refreshes the spotify stream counts every day.
+a little time capsule of the russian hyperpop i listened to in 2021.<br>
+i'm working on an update with a bit of history, links to four music platforms and a quiz where you guess tracks from blurry covers.<br>
+you get 15 seconds per track and a little result card to send to your friends.
 
 #### what i use
 
