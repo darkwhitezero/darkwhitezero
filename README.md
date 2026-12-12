@@ -20,8 +20,8 @@ started as plain JS, then i moved it to Vue 3 + TypeScript and added tests.<br>
 
 **[hyperpop-2021](https://github.com/darkwhitezero/hyperpop-2021)** ([open it](https://darkwhitezero.github.io/hyperpop-2021/))<br>
 a little time capsule of the russian hyperpop i listened to in 2021.<br>
-i'm working on an update with a bit of history, links to four music platforms and a quiz where you guess tracks from blurry covers.<br>
-you get 15 seconds per track and a little result card to send to your friends.
+i wrote a bit about the scene and linked each track on four music platforms.<br>
+[can you name all 10 tracks from blurry covers?](https://darkwhitezero.github.io/hyperpop-2021/#quiz) you get 15 seconds per track and a scorecard to share with friends.
 
 #### what i use
 
